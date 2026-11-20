@@ -1,4 +1,13 @@
 <!DOCTYPE html>
+<!--
+    projects.html: the projects page. Shows a Coming Soon image until project content is added.
+
+    How the site fits together:
+    - style.css styles every page and script.js runs on every page.
+    - The nav bar (<header>) and the <footer> are copied into each page (index.html, team.html, projects.html).
+      If you change a link or text in one of them, change it on all three pages.
+    - Before changing anything, check with one of the chairs or the webmaster, and read README.md.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -12,15 +21,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- The header section contains the navigation bar with the logo, navigation links -->
+<!-- ======================= NAV BAR =======================
+     Same on every page. Logo, page links, Socials drop-down, Join IEEE button,
+     and the menu button that only shows on phones.
+     Links to sections on the home page use index.html#section-id -->
 <header>
     <nav>
-        <a href="index.html#home" class="logo">
+        <a href="index.html#welcome-banner" class="logo">
             <img src="assets/img/ucsc-ieee-logo.png" alt="IEEE UCSC logo">
         </a>
 
         <ul class="nav-links">
-            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#welcome-banner">Home</a></li>
             <li><a href="index.html#about-us">About Us</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="team.html">Team</a></li>
@@ -66,7 +78,8 @@
 </header>
 
 
-<!-- The projects section shows the club's projects (coming soon for now) -->
+<!-- ======================= PROJECTS =======================
+     Placeholder for now. Replace the Coming Soon image with the club's projects when they're ready -->
 
 <section class="projects">
     <h1 data-reveal="up">Projects</h1>
@@ -74,7 +87,9 @@
 </section>
 
 
-<!-- The footer section contains the logo, name, social media links, and copyright information -->
+<!-- ======================= FOOTER =======================
+     Same on every page. Logo, club name, social icons (email, Instagram, Discord), copyright.
+     Update the year in the copyright line each January -->
  
 <footer class="site-footer">
     <img src="assets/img/ucsc-ieee-logo.png" alt="IEEE UCSC logo" class="footer-logo">

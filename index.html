@@ -1,4 +1,13 @@
 <!DOCTYPE html>
+<!--
+    index.html: the home page. Sections in order: Welcome Banner, About Us, Connect With Us, Events.
+
+    How the site fits together:
+    - style.css styles every page and script.js runs on every page.
+    - The nav bar (<header>) and the <footer> are copied into each page (index.html, team.html, projects.html).
+      If you change a link or text in one of them, change it on all three pages.
+    - Before changing anything, check with one of the chairs or the webmaster, and read README.md.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -12,15 +21,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- The header section contains the navigation bar with the logo, navigation links -->
+<!-- ======================= NAV BAR =======================
+     Same on every page. Logo, page links, Socials drop-down, Join IEEE button,
+     and the menu button that only shows on phones.
+     Links to sections on the home page use index.html#section-id -->
 <header>
     <nav>
-        <a href="#home" class="logo">
+        <a href="#welcome-banner" class="logo">
             <img src="assets/img/ucsc-ieee-logo.png" alt="IEEE UCSC logo">
         </a>
 
         <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
+            <li><a href="#welcome-banner">Home</a></li>
             <li><a href="#about-us">About Us</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="team.html">Team</a></li>
@@ -66,15 +78,20 @@
 </header>
 
 
-<!-- The home section is a prominent area that welcomes visitors to the website -->
+<!-- ======================= WELCOME BANNER =======================
+     The big photo with the club name at the top of the home page.
+     The photo is set in style.css (.welcome-banner) and lives at assets/img/welcome-banner.jpg.
+     To swap it, replace that file with a new photo (keep it under ~500 KB so the page loads fast) -->
 
-<section id="home" class="home">
+<section id="welcome-banner" class="welcome-banner">
     <h1>Welcome to UCSC IEEE</h1>
     <p>Advancing Technology for Humanity</p>
 </section>
 
 
-<!-- The about-us section provides information about the organization, its mission, and its purpose -->
+<!-- ======================= ABOUT US =======================
+     Left side: club description, one <h3> title + <p> paragraph per topic.
+     Right side: photo slider -->
 
 <section id="about-us" class="about-us">
     <div class="about-us-text" data-reveal="left">
@@ -96,11 +113,14 @@
         <p>Build projects, grow your professional network, and find peers who share your drive to build technology.</p>
     </div>
 
-    <!-- Photo slider, click the arrows or dots to slide between photos -->
+    <!-- Photo slider. Moves on its own every 4 seconds (speed is autoplayDelay in script.js),
+         and the arrows and dots let people move it by hand.
+         To add a photo: put the image in assets/img, add an <img> to slider-track,
+         AND add one more slider-dot button below so the dots match the number of photos -->
     <div class="slider" data-reveal="right">
         <div class="slider-track">
             <img src="assets/img/coming-soon.jpeg" alt="Coming soon">
-            <img src="assets/img/home-picture.JPEG" alt="UCSC campus">
+            <img src="assets/img/welcome-banner.jpg" alt="IEEE at UCSC members with Sammy the Slug">
             <img src="assets/img/coming-soon.jpeg" alt="Coming soon">
         </div>
 
@@ -115,7 +135,10 @@
     </div>
 </section>
 
-<!-- The connect section lists the ways to get involved and keep up with the club -->
+<!-- ======================= CONNECT WITH US =======================
+     One card per way to reach the club. Only list things the club actually has.
+     To add one, copy a whole connect-card block and change the icon, title, text, and link.
+     External links get target="_blank" (opens a new tab) and the small arrow icon; email links don't -->
 <section id="connect" class="connect">
     <h2 data-reveal="up">Connect With Us</h2>
     <p class="connect-subtitle" data-reveal="up">Stay updated with our latest events, workshops, projects, and more!</p>
@@ -164,7 +187,9 @@
 </section>
 
 
-<!-- The calendar section embeds a Google Calendar to display upcoming events and activities -->
+<!-- ======================= EVENTS =======================
+     Upcoming Events cards (filled in automatically from Google Calendar, see README.md)
+     and the full embedded Google Calendar below them -->
 <section id="calendar" class="calendar" >
     <h2 data-reveal="up">Events</h2>
 
@@ -196,7 +221,9 @@
 </section>
 
 
-<!-- The footer section contains the logo, name, social media links, and copyright information -->
+<!-- ======================= FOOTER =======================
+     Same on every page. Logo, club name, social icons (email, Instagram, Discord), copyright.
+     Update the year in the copyright line each January -->
  
 <footer class="site-footer">
     <img src="assets/img/ucsc-ieee-logo.png" alt="IEEE UCSC logo" class="footer-logo">

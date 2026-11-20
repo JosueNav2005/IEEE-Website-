@@ -1,3 +1,21 @@
+/* =====================================================================
+   script.js: everything that moves or reacts on the IEEE at UCSC website.
+   Loaded at the bottom of every page. Each part checks that its section exists on
+   the current page first, so one file works for all pages.
+
+   Parts, in order:
+     1. Team flip cards ............ team.html
+     2. Page fade transitions ...... every page
+     3. About Us photo slider ...... index.html (speed: autoplayDelay)
+     4. Phone menu button .......... every page
+     5. Socials drop-down .......... every page
+     6. Scroll animations .......... anything with data-reveal="up|left|right" in the HTML
+     7. Nav bar shadow ............. every page
+     8. Upcoming Events cards ...... index.html, pulls from Google Calendar (see README.md)
+
+   Leave a short comment when you add or change something so the next person can follow it.
+   ===================================================================== */
+
 //Flips card for the team section when clicked, but not when the social media links are clicked
 
 const teamCards = document.querySelectorAll('.team-card');
@@ -179,7 +197,9 @@ updateHeaderShadow();
 
 //Fills the Upcoming Events cards with the next 3 events from the club Google Calendar
 
-//Paste the Google API key here (see README). The calendar has to be public for this to work
+//Google API key for reading the club calendar (see README). The calendar has to be public for this to work.
+//Don't delete or change this key. It only works from the club website, so it's fine that people can see it.
+//To change which calendar the cards use, change CALENDAR_ID
 const GOOGLE_API_KEY = 'AIzaSyBzO8g4s3YSlPPHOoSrJnKrTvv9Uah63PI';
 const CALENDAR_ID = 'ieeeucsc26@gmail.com';
 const CLUB_TIME_ZONE = 'America/Los_Angeles';

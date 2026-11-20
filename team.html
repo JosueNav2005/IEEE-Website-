@@ -1,4 +1,13 @@
 <!DOCTYPE html>
+<!--
+    team.html: the officers page. One flip card per officer.
+
+    How the site fits together:
+    - style.css styles every page and script.js runs on every page.
+    - The nav bar (<header>) and the <footer> are copied into each page (index.html, team.html, projects.html).
+      If you change a link or text in one of them, change it on all three pages.
+    - Before changing anything, check with one of the chairs or the webmaster, and read README.md.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -12,15 +21,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- The header section contains the navigation bar with the logo, navigation links -->
+<!-- ======================= NAV BAR =======================
+     Same on every page. Logo, page links, Socials drop-down, Join IEEE button,
+     and the menu button that only shows on phones.
+     Links to sections on the home page use index.html#section-id -->
 <header>
     <nav>
-        <a href="index.html#home" class="logo">
+        <a href="index.html#welcome-banner" class="logo">
             <img src="assets/img/ucsc-ieee-logo.png" alt="IEEE UCSC logo">
         </a>
 
         <ul class="nav-links">
-            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#welcome-banner">Home</a></li>
             <li><a href="index.html#about-us">About Us</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="team.html">Team</a></li>
@@ -66,7 +78,18 @@
 </header>
 
 
-<!-- Meet our Team section introduces the team members with their photos, names, and roles -->
+<!-- ======================= OFFICER CARDS =======================
+     Each officer is one team-card block. Clicking a card flips it to show the intro on the back.
+
+     To add an officer: copy a whole team-card block (from <div class="team-card"> to its closing </div>)
+     and change:
+       - the photo src and alt (put the photo in assets/img, a square-ish photo works best)
+       - the name (it appears twice: on the front AND the back)
+       - the role
+       - the mailto: email and the LinkedIn link
+       - the intro on the back
+     To remove an officer, delete their whole team-card block.
+     Cards go in the order they appear here. -->
 <section class="team">
     <h1 data-reveal="up">OUR TEAM</h1>
     <p class="team-subtitle" data-reveal="up">Meet the Officers</p>
@@ -337,7 +360,9 @@
 </section>
 
 
-<!-- The footer section contains the logo, name, social media links, and copyright information -->
+<!-- ======================= FOOTER =======================
+     Same on every page. Logo, club name, social icons (email, Instagram, Discord), copyright.
+     Update the year in the copyright line each January -->
  
 <footer class="site-footer">
     <img src="assets/img/ucsc-ieee-logo.png" alt="IEEE UCSC logo" class="footer-logo">
